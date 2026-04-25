@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodConnect — A social impact platform connecting food donors, volunteers, and NGOs to eliminate food waste and feed communities.">
+  <title>FoodConnect — Connecting Surplus Food to Those in Need</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="page-loader cinematic-loader" id="pageLoader">
+    <div class="loader-scene story-scene">
+      <div class="scene-divider"></div>
+      <div class="scene-left">
+        <div class="person">🧑‍🌾<span class="box-icon">🍎</span></div>
+        <div class="person">👩‍🍳<span class="box-icon">🥖</span></div>
+      </div>
+      <div class="scene-center-logo">🍃</div>
+      <div class="light-trail"></div>
+      <div class="scene-right">
+        <div class="person">🧍‍♂️
+          <div class="story-plate">🍽️</div>
+          <div class="story-heart">❤️</div>
+        </div>
+      </div>
+      <div class="flying-food fly-1">🍎</div>
+      <div class="flying-food fly-2">🥖</div>
+    </div>
+    <div class="loader-text">Nourishing Communities...</div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo-icon">🍃</div>
+        FoodConnect
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="impact.html">Impact Stats</a>
+      </div>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="login.html" class="btn btn-primary btn-spring ripple-effect">Get Started</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <main class="page-content">
+    <section class="hero" style="position:relative; overflow:hidden;">
+      <div class="bg-orb bg-orb-1"></div>
+      <div class="bg-orb bg-orb-2"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content hero-cinematic">
+            <div class="hero-badge">
+              <span>🌱</span> Fighting food waste, feeding communities
+            </div>
+            <h1>Give Food a <span class="text-gradient">Second Life</span></h1>
+            <p>FoodConnect bridges the gap between surplus food and hungry communities. Join our network of donors, volunteers, and NGOs making a real difference.</p>
+            <div class="hero-actions">
+              <a href="login-donor.html" class="btn btn-primary btn-lg btn-spring ripple-effect pulse-glow">
+                Start Donating
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="about.html" class="btn btn-secondary btn-lg btn-spring">Learn More</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <h3 data-target="50240">0</h3>
+                <p>Meals Delivered</p>
+              </div>
+              <div class="hero-stat">
+                <h3 data-target="218">0</h3>
+                <p>Active Volunteers</p>
+              </div>
+              <div class="hero-stat">
+                <h3 data-target="87">0</h3>
+                <p>Partner NGOs</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-illustration journey-scene" id="heroIllustration">
+              <div class="journey-nodes">
+                <div class="journey-node donor-node pulse-glow">
+                  <div class="node-icon">🏪</div>
+                  <div class="node-label">Donor</div>
+                </div>
+                <div class="journey-package pkg-1">📦</div>
+                <div class="journey-node truck-node levitate">
+                  <div class="node-icon">🚚</div>
+                  <div class="node-label">FoodConnect</div>
+                </div>
+                <div class="journey-package pkg-2">🥗</div>
+                <div class="journey-node ngo-node pulse-glow">
+                  <div class="node-icon">🫂</div>
+                  <div class="node-label">Community</div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-float-card top-right orbit" data-animate="fade-up" data-delay="5">
+              <div class="card-icon green">📦</div>
+              <div>
+                <div style="font-size:13px; font-weight:700;">New Donation</div>
+                <div style="font-size:11px; color:var(--color-text-muted);">12 meals • 3 min ago</div>
+              </div>
+            </div>
+            <div class="hero-float-card bottom-left levitate-slow" data-animate="fade-up" data-delay="6">
+              <div class="card-icon amber">🚚</div>
+              <div>
+                <div style="font-size:13px; font-weight:700;">Pickup Assigned</div>
+                <div style="font-size:11px; color:var(--color-text-muted);">Volunteer en route</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-it-works section-transition">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <div class="badge">⚡ Simple Process</div>
+          <h2>How FoodConnect Works</h2>
+          <p>Three easy steps to turn surplus food into community meals</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card magnetic-card rotate-on-hover" data-animate="flip-up" data-delay="1">
+            <div class="step-number">1</div>
+            <div class="step-icon">📋</div>
+            <h3>List Surplus Food</h3>
+            <p>Restaurants and individuals list their surplus food items with photos, quantity, and pickup details.</p>
+          </div>
+          <div class="step-card magnetic-card rotate-on-hover" data-animate="flip-up" data-delay="3">
+            <div class="step-number">2</div>
+            <div class="step-icon">🚗</div>
+            <h3>Volunteer Pickup</h3>
+            <p>Nearby volunteers see pending pickups on a map and accept deliveries in real-time.</p>
+          </div>
+          <div class="step-card magnetic-card rotate-on-hover" data-animate="flip-up" data-delay="5">
+            <div class="step-number">3</div>
+            <div class="step-icon">💚</div>
+            <h3>Deliver to NGOs</h3>
+            <p>Food reaches registered NGOs and community kitchens, feeding those who need it most.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" style="position:relative; overflow:hidden;">
+      <div class="bg-orb bg-orb-3"></div>
+      <div class="container">
+        <div class="section-header" data-animate="blur-in">
+          <div class="badge">✨ Platform Features</div>
+          <h2>Built for Impact</h2>
+          <p>Every feature is designed to maximize food recovery and community impact</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="1">
+            <div class="feature-icon">📸</div>
+            <h3>Photo Listings</h3>
+            <p>Donors upload photos of surplus food for transparency and trust with recipients.</p>
+          </div>
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="2">
+            <div class="feature-icon">🗺️</div>
+            <h3>Live Map View</h3>
+            <p>Volunteers see real-time pickup locations on an interactive map for efficient routing.</p>
+          </div>
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="3">
+            <div class="feature-icon">📊</div>
+            <h3>Impact Tracking</h3>
+            <p>Every donation is tracked — see meals delivered, food saved, and communities served.</p>
+          </div>
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="4">
+            <div class="feature-icon">🔔</div>
+            <h3>Smart Notifications</h3>
+            <p>NGOs get alerted when food matching their needs is listed nearby.</p>
+          </div>
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="5">
+            <div class="feature-icon">🤖</div>
+            <h3>AI Matching</h3>
+            <p>Intelligent matching connects the right food with the right community at the right time.</p>
+          </div>
+          <div class="feature-card magnetic-card rotate-on-hover" data-animate="fade-up" data-delay="6">
+            <div class="feature-icon">🛡️</div>
+            <h3>Verified Partners</h3>
+            <p>All NGOs and major donors are verified to ensure food reaches genuine recipients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-transition" style="background: var(--color-bg-alt);">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <div class="badge">💬 Community Stories</div>
+          <h2>What People Are Saying</h2>
+          <p>Hear from donors, volunteers, and NGOs making a difference every day</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card magnetic-card" data-animate="fade-up" data-delay="1">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>"FoodConnect made it incredibly easy for us to donate our leftover catering meals. Knowing it goes to families in need — that's priceless."</blockquote>
+            <div class="testimonial-author">
+              <div class="avatar">MK</div>
+              <div>
+                <div class="name">Maya Kumar</div>
+                <div class="role">Restaurant Owner</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card magnetic-card" data-animate="fade-up" data-delay="3">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>"I volunteer on weekends. The map feature makes it so easy to plan my pickups. I can help 3-4 places in a single trip!"</blockquote>
+            <div class="testimonial-author">
+              <div class="avatar">AJ</div>
+              <div>
+                <div class="name">Alex Johnson</div>
+                <div class="role">Weekend Volunteer</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card magnetic-card" data-animate="fade-up" data-delay="5">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote>"Our community kitchen receives fresh food daily through FoodConnect. It's transformed how we serve over 200 families."</blockquote>
+            <div class="testimonial-author">
+              <div class="avatar">PR</div>
+              <div>
+                <div class="name">Priya Reddy</div>
+                <div class="role">NGO Director</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner gradient-animated" data-animate="zoom-in">
+          <h2>Ready to Make a Difference?</h2>
+          <p>Join thousands of donors, volunteers, and NGOs fighting food waste together.</p>
+          <a href="login.html" class="btn btn-primary btn-lg btn-spring ripple-effect">
+            Join FoodConnect Today
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" data-animate="fade-up">
+        <div class="footer-brand">
+          <div class="nav-brand" style="color:white; margin-bottom: 8px;">
+            <div class="logo-icon">🍃</div>
+            FoodConnect
+          </div>
+          <p>Bridging the gap between surplus food and communities in need. Every meal counts.</p>
+        </div>
+        <div>
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="link-slide">About Us</a></li>
+            <li><a href="impact.html" class="link-slide">Impact Stats</a></li>
+            <li><a href="dashboard.html" class="link-slide">Dashboard</a></li>
+            <li><a href="login.html" class="link-slide">Sign Up</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="link-slide">Food Safety Guide</a></li>
+            <li><a href="#" class="link-slide">Volunteer Handbook</a></li>
+            <li><a href="#" class="link-slide">NGO Partnership</a></li>
+            <li><a href="#" class="link-slide">API Docs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="link-slide">Privacy Policy</a></li>
+            <li><a href="#" class="link-slide">Terms of Service</a></li>
+            <li><a href="#" class="link-slide">Cookie Policy</a></li>
+            <li><a href="#" class="link-slide">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 FoodConnect. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="GitHub">⌂</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js"></script>
+</body>
+</html>

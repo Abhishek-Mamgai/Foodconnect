@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or create your FoodConnect account — join as a Donor, Volunteer, or NGO.">
+  <title>Login — FoodConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="page-loader cinematic-loader" id="pageLoader">
+    <div class="loader-scene story-scene">
+      <div class="scene-divider"></div>
+      <div class="scene-left">
+        <div class="person">🧑‍🌾<span class="box-icon">🍎</span></div>
+        <div class="person">👩‍🍳<span class="box-icon">🥖</span></div>
+      </div>
+      <div class="scene-center-logo">🍃</div>
+      <div class="light-trail"></div>
+      <div class="scene-right">
+        <div class="person">🧍‍♂️
+          <div class="story-plate">🍽️</div>
+          <div class="story-heart">❤️</div>
+        </div>
+      </div>
+      <div class="flying-food fly-1">🍎</div>
+      <div class="flying-food fly-2">🥖</div>
+    </div>
+    <div class="loader-text">Nourishing Communities...</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo-icon">🍃</div>
+        FoodConnect
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="impact.html">Impact Stats</a>
+      </div>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost active">Log in</a>
+        <a href="login.html" class="btn btn-primary btn-spring ripple-effect">Get Started</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <section class="auth-page" style="position:relative; overflow:hidden;">
+      <div class="bg-orb bg-orb-1"></div>
+      <div class="bg-orb bg-orb-2"></div>
+      <div class="auth-container">
+        <div class="auth-card" data-animate="zoom-in">
+          <div class="auth-card gateway-card" data-animate="zoom-in">
+          <!-- Header -->
+          <div class="auth-header">
+            <div class="auth-logo pulse-glow">🍃</div>
+            <h1>Choose Your Portal</h1>
+            <p>Select your role to access your dedicated workspace</p>
+          </div>
+
+          <div class="portal-grid">
+            <a href="login-donor.html" class="portal-card donor-portal">
+              <div class="portal-icon">🏪</div>
+              <div class="portal-content">
+                <h3>Donor Portal</h3>
+                <p>For restaurants & individuals donating surplus food</p>
+              </div>
+              <div class="portal-arrow">→</div>
+            </a>
+
+            <a href="login-ngo.html" class="portal-card ngo-portal">
+              <div class="portal-icon">🏛️</div>
+              <div class="portal-content">
+                <h3>NGO Portal</h3>
+                <p>For community kitchens & charitable organizations</p>
+              </div>
+              <div class="portal-arrow">→</div>
+            </a>
+
+            <a href="login-volunteer.html" class="portal-card volunteer-portal">
+              <div class="portal-icon">🛵</div>
+              <div class="portal-content">
+                <h3>Volunteer Portal</h3>
+                <p>For heroes helping with food rescue & delivery</p>
+              </div>
+              <div class="portal-arrow">→</div>
+            </a>
+          </div>
+
+          <div class="auth-footer">
+            Don't have an account yet? <strong>Join the movement</strong>
+          </div>
+        </div>
+        </div>
+
+        <!-- Trust badges -->
+        <div style="text-align:center; margin-top:var(--space-xl); display:flex; justify-content:center; gap:var(--space-xl);" data-animate="fade-up" data-delay="4">
+          <span style="font-size:var(--font-size-xs); color:var(--color-text-muted); display:flex; align-items:center; gap:4px;">🔒 256-bit SSL</span>
+          <span style="font-size:var(--font-size-xs); color:var(--color-text-muted); display:flex; align-items:center; gap:4px;">🛡️ GDPR Compliant</span>
+          <span style="font-size:var(--font-size-xs); color:var(--color-text-muted); display:flex; align-items:center; gap:4px;">✓ SOC-2 Certified</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+

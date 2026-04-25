@@ -1,0 +1,336 @@
+/* =============================================
+   FoodConnect — Login / Signup Page Styles
+   ============================================= */
+
+/* ---------- Auth Layout ---------- */
+.auth-page {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl) var(--space-xl);
+  background: linear-gradient(180deg, var(--emerald-50) 0%, var(--color-bg) 50%);
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.auth-card {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--color-border);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.auth-logo {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--emerald-500), var(--emerald-600));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 28px;
+  margin: 0 auto var(--space-lg);
+}
+
+.auth-header h1 {
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--space-xs);
+}
+
+.auth-header p {
+  font-size: var(--font-size-sm);
+}
+
+/* ---------- Google Button ---------- */
+.btn-google {
+  width: 100%;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: white;
+  border: 1.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  transition: all var(--transition-base);
+  margin-bottom: var(--space-xl);
+  cursor: pointer;
+}
+
+.btn-google:hover {
+  border-color: var(--slate-300);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.btn-google:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-google svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- Divider ---------- */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.auth-divider span {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Auth Form ---------- */
+.auth-form .form-group {
+  margin-bottom: var(--space-md);
+}
+
+.auth-form .form-input {
+  padding: 14px 16px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+}
+
+.form-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.form-check input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--emerald-600);
+  cursor: pointer;
+}
+
+.form-link {
+  font-size: var(--font-size-sm);
+  color: var(--emerald-600);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.form-link:hover {
+  color: var(--emerald-700);
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 14px;
+  font-size: var(--font-size-base);
+}
+
+/* ---------- Auth Footer ---------- */
+.auth-footer {
+  text-align: center;
+  margin-top: var(--space-xl);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.auth-footer a {
+  color: var(--emerald-600);
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  color: var(--emerald-700);
+}
+
+/* ---------- Auth Tabs ---------- */
+.auth-tabs {
+  display: flex;
+  background: var(--slate-100);
+  border-radius: var(--radius-md);
+  padding: 4px;
+  margin-bottom: var(--space-xl);
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.auth-tab.active {
+  background: white;
+  color: var(--color-text);
+  box-shadow: var(--shadow-sm);
+}
+
+.auth-tab:hover:not(.active) {
+  color: var(--color-text);
+}
+
+/* ---------- Role Selector (Signup) ---------- */
+.role-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.role-option {
+  padding: var(--space-md);
+  text-align: center;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.role-option:hover {
+  border-color: var(--emerald-300);
+  background: var(--emerald-50);
+}
+
+.role-option.selected {
+  border-color: var(--emerald-500);
+  background: var(--emerald-50);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.role-option .role-icon {
+  font-size: 24px;
+  margin-bottom: var(--space-xs);
+}
+
+.role-option .role-name {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.role-option input { display: none; }
+
+/* ---------- Password Strength ---------- */
+.password-strength {
+  display: flex;
+  gap: 4px;
+  margin-top: var(--space-sm);
+}
+
+.strength-bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--slate-200);
+  transition: background var(--transition-fast);
+}
+
+.strength-bar.active.weak   { background: #ef4444; }
+.strength-bar.active.medium { background: #f59e0b; }
+.strength-bar.active.strong { background: var(--emerald-500); }
+
+/* ---------- Portal Gateway ---------- */
+.portal-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.portal-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background: var(--slate-50);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.portal-card:hover {
+  background: white;
+  border-color: var(--emerald-400);
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.portal-icon {
+  width: 50px; height: 50px;
+  background: white;
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.portal-content { flex: 1; }
+.portal-content h3 { font-size: 15px; font-weight: 700; margin-bottom: 2px; color: var(--slate-900); }
+.portal-content p { font-size: 12px; color: var(--color-text-muted); }
+
+.portal-arrow {
+  font-size: 20px; color: var(--color-text-muted);
+  transition: transform 0.3s ease;
+}
+
+.portal-card:hover .portal-arrow {
+  color: var(--emerald-600);
+  transform: translateX(4px);
+}
+
+.donor-portal:hover { background: linear-gradient(90deg, #fff, #ecfdf5); }
+.ngo-portal:hover { background: linear-gradient(90deg, #fff, #eff6ff); }
+.volunteer-portal:hover { background: linear-gradient(90deg, #fff, #fff7ed); }
+
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+  }
+
+  .role-selector {
+    grid-template-columns: 1fr;
+  }
+}

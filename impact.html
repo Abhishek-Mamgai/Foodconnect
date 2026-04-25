@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodConnect Impact Stats — See real-time data on meals delivered, food saved, and communities served.">
+  <title>Impact Stats — FoodConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/impact.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader"><div class="auth-logo pulse-glow" style="width: 80px; height: 80px; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: flex; align-items: center; justify-content: center; font-size: 40px; margin: auto;">??</div></div>
+      <div class="flying-food fly-1">🍎</div>
+      <div class="flying-food fly-2">🥖</div>
+    </div>
+    <div class="loader-text">Nourishing Communities...</div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo-icon">🍃</div>
+        FoodConnect
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="impact.html" class="active">Impact Stats</a>
+      </div>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="login.html" class="btn btn-primary btn-spring ripple-effect">Get Started</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <!-- Impact Hero -->
+    <section class="impact-hero" style="position:relative; overflow:hidden;">
+      <div class="bg-orb bg-orb-1"></div>
+      <div class="bg-orb bg-orb-3"></div>
+      <div class="container hero-cinematic">
+        <div class="badge">📊 Live Impact Data</div>
+        <h1>Our Collective <span class="text-gradient">Impact</span></h1>
+        <p>Real numbers from real impact. Every donation, pickup, and delivery is tracked to show how our community fights food waste together.</p>
+      </div>
+    </section>
+
+    <!-- Big Counters -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="impact-counters">
+          <div class="counter-card magnetic-card" data-animate="flip-up" data-delay="1">
+            <div class="counter-icon">🍽️</div>
+            <div class="counter-value counter-animate" data-target="50240">0</div>
+            <div class="counter-label">Meals Delivered</div>
+            <div class="counter-detail">+340 this week</div>
+          </div>
+          <div class="counter-card magnetic-card" data-animate="flip-up" data-delay="3">
+            <div class="counter-icon">♻️</div>
+            <div class="counter-value counter-animate" data-target="18750">0</div>
+            <div class="counter-label">Kg Food Rescued</div>
+            <div class="counter-detail">~37,500 lbs saved</div>
+          </div>
+          <div class="counter-card magnetic-card" data-animate="flip-up" data-delay="5">
+            <div class="counter-icon">👥</div>
+            <div class="counter-value counter-animate" data-target="8420">0</div>
+            <div class="counter-label">Families Served</div>
+            <div class="counter-detail">Across 15 cities</div>
+          </div>
+          <div class="counter-card magnetic-card" data-animate="flip-up" data-delay="7">
+            <div class="counter-icon">🌍</div>
+            <div class="counter-value counter-animate" data-target="26">0</div>
+            <div class="counter-label">Tons CO₂ Saved</div>
+            <div class="counter-detail">Environmental impact</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact By Region -->
+    <section class="section section-transition" style="background: var(--color-bg-alt); position:relative; overflow:hidden;">
+      <div class="bg-orb bg-orb-2"></div>
+      <div class="container">
+        <div class="section-header" data-animate="blur-in">
+          <div class="badge">📍 Regional Breakdown</div>
+          <h2>Impact by Region</h2>
+          <p>See how different cities contribute to our food rescue mission</p>
+        </div>
+        <div class="region-grid">
+          <div class="region-chart" data-animate="fade-left">
+            <h3>Top Contributing Cities</h3>
+            <div class="bar-chart" id="barChart">
+              <div class="bar-item">
+                <div class="bar-label">Mumbai</div>
+                <div class="bar-track"><div class="bar-fill" data-width="92%"></div></div>
+                <div class="bar-value">12,480</div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">Delhi</div>
+                <div class="bar-track"><div class="bar-fill" data-width="78%"></div></div>
+                <div class="bar-value">10,220</div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">Bangalore</div>
+                <div class="bar-track"><div class="bar-fill" data-width="65%"></div></div>
+                <div class="bar-value">8,650</div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">Chennai</div>
+                <div class="bar-track"><div class="bar-fill" data-width="52%"></div></div>
+                <div class="bar-value">6,840</div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">Hyderabad</div>
+                <div class="bar-track"><div class="bar-fill" data-width="45%"></div></div>
+                <div class="bar-value">5,920</div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">Pune</div>
+                <div class="bar-track"><div class="bar-fill" data-width="35%"></div></div>
+                <div class="bar-value">4,310</div>
+              </div>
+            </div>
+          </div>
+
+          <div data-animate="fade-right">
+            <h3 style="font-size:var(--font-size-lg); margin-bottom: var(--space-lg);">🏆 Recent Milestones</h3>
+            <div class="milestones">
+              <div class="milestone-card magnetic-card" data-animate="fade-up" data-delay="1">
+                <div class="milestone-date"><div class="month">Mar</div><div class="year">2026</div></div>
+                <div class="milestone-info"><h4>50,000 Meals Milestone 🎉</h4><p>Crossed 50K meals delivered — our biggest milestone yet!</p></div>
+              </div>
+              <div class="milestone-card magnetic-card" data-animate="fade-up" data-delay="2">
+                <div class="milestone-date"><div class="month">Feb</div><div class="year">2026</div></div>
+                <div class="milestone-info"><h4>200th Volunteer Joined</h4><p>Our volunteer network continues to grow across 15 cities.</p></div>
+              </div>
+              <div class="milestone-card magnetic-card" data-animate="fade-up" data-delay="3">
+                <div class="milestone-date"><div class="month">Jan</div><div class="year">2026</div></div>
+                <div class="milestone-info"><h4>AI Matching Launched</h4><p>Intelligent food matching reduced average delivery time by 40%.</p></div>
+              </div>
+              <div class="milestone-card magnetic-card" data-animate="fade-up" data-delay="4">
+                <div class="milestone-date"><div class="month">Dec</div><div class="year">2025</div></div>
+                <div class="milestone-info"><h4>Partnership with FoodBank.org</h4><p>Major partnership multiplied our reach to 5 new states.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section class="section section-transition">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <div class="badge">🏅 Top Contributors</div>
+          <h2>Community Leaderboard</h2>
+          <p>Celebrating the heroes who make the biggest impact</p>
+        </div>
+        <div style="max-width: 700px; margin: 0 auto;">
+          <div class="leaderboard" class="auth-card zoom-in revealed">
+            <div class="leaderboard-header">
+              <h3>This Month's Champions</h3>
+              <span class="tag tag-emerald">March 2026</span>
+            </div>
+            <div class="leaderboard-body">
+              <div class="leaderboard-item">
+                <div class="leaderboard-rank gold">1</div>
+                <div class="leaderboard-user"><div class="avatar">MK</div><div><div class="name">Maya Kumar</div><div class="contribution">Spice Kitchen — 320 meals donated</div></div></div>
+                <div class="leaderboard-score">1,280 pts</div>
+              </div>
+              <div class="leaderboard-item">
+                <div class="leaderboard-rank silver">2</div>
+                <div class="leaderboard-user"><div class="avatar">AJ</div><div><div class="name">Alex Johnson</div><div class="contribution">Volunteer — 42 deliveries completed</div></div></div>
+                <div class="leaderboard-score">960 pts</div>
+              </div>
+              <div class="leaderboard-item">
+                <div class="leaderboard-rank bronze">3</div>
+                <div class="leaderboard-user"><div class="avatar">PR</div><div><div class="name">Priya Reddy</div><div class="contribution">CareKitchen NGO — 200 families served</div></div></div>
+                <div class="leaderboard-score">840 pts</div>
+              </div>
+              <div class="leaderboard-item">
+                <div class="leaderboard-rank">4</div>
+                <div class="leaderboard-user"><div class="avatar">RV</div><div><div class="name">Rahul Verma</div><div class="contribution">Baker's Corner — 180 meals donated</div></div></div>
+                <div class="leaderboard-score">720 pts</div>
+              </div>
+              <div class="leaderboard-item">
+                <div class="leaderboard-rank">5</div>
+                <div class="leaderboard-user"><div class="avatar">SL</div><div><div class="name">Sara Lee</div><div class="contribution">Volunteer — 35 deliveries completed</div></div></div>
+                <div class="leaderboard-score">640 pts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Categories -->
+    <section class="section section-transition" style="background: var(--color-bg-alt);">
+      <div class="container">
+        <div class="section-header" data-animate="blur-in">
+          <div class="badge">📈 By The Numbers</div>
+          <h2>Impact Categories</h2>
+          <p>Breaking down our impact across different dimensions</p>
+        </div>
+        <div class="impact-categories">
+          <div class="impact-cat-card magnetic-card" data-animate="flip-up" data-delay="1">
+            <div class="impact-cat-icon">🏪</div>
+            <h3>Restaurant Partners</h3>
+            <p>Active restaurants and food businesses donating surplus meals regularly.</p>
+            <div class="impact-cat-value counter-animate" data-target="145">0</div>
+            <div class="impact-cat-unit">active donors</div>
+          </div>
+          <div class="impact-cat-card magnetic-card" data-animate="flip-up" data-delay="3">
+            <div class="impact-cat-icon">🚗</div>
+            <h3>Volunteer Network</h3>
+            <p>Dedicated volunteers handling pickup and delivery logistics daily.</p>
+            <div class="impact-cat-value counter-animate" data-target="218">0</div>
+            <div class="impact-cat-unit">active volunteers</div>
+          </div>
+          <div class="impact-cat-card magnetic-card" data-animate="flip-up" data-delay="5">
+            <div class="impact-cat-icon">🏛️</div>
+            <h3>NGO Partners</h3>
+            <p>Verified NGOs and community kitchens receiving food for their communities.</p>
+            <div class="impact-cat-value counter-animate" data-target="87">0</div>
+            <div class="impact-cat-unit">partner organizations</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner gradient-animated" class="auth-card zoom-in revealed">
+          <h2>Help Us Grow the Impact</h2>
+          <p>Every new member amplifies our collective power to fight food waste. Join as a donor, volunteer, or NGO.</p>
+          <a href="login.html" class="btn btn-primary btn-lg btn-spring ripple-effect">
+            Join FoodConnect
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" data-animate="fade-up">
+        <div class="footer-brand">
+          <div class="nav-brand" style="color:white; margin-bottom: 8px;">
+            <div class="logo-icon">🍃</div>
+            FoodConnect
+          </div>
+          <p>Bridging the gap between surplus food and communities in need. Every meal counts.</p>
+        </div>
+        <div>
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="link-slide">About Us</a></li>
+            <li><a href="impact.html" class="link-slide">Impact Stats</a></li>
+            <li><a href="dashboard.html" class="link-slide">Dashboard</a></li>
+            <li><a href="login.html" class="link-slide">Sign Up</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="link-slide">Food Safety Guide</a></li>
+            <li><a href="#" class="link-slide">Volunteer Handbook</a></li>
+            <li><a href="#" class="link-slide">NGO Partnership</a></li>
+            <li><a href="#" class="link-slide">API Docs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="link-slide">Privacy Policy</a></li>
+            <li><a href="#" class="link-slide">Terms of Service</a></li>
+            <li><a href="#" class="link-slide">Cookie Policy</a></li>
+            <li><a href="#" class="link-slide">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 FoodConnect. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="GitHub">⌂</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js"></script>
+</body>
+</html>
+

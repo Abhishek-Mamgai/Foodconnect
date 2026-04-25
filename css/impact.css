@@ -1,0 +1,381 @@
+/* =============================================
+   FoodConnect — Impact Stats Page Styles
+   ============================================= */
+
+/* ---------- Impact Hero ---------- */
+.impact-hero {
+  padding: var(--space-4xl) 0 var(--space-2xl);
+  text-align: center;
+  background: linear-gradient(180deg, var(--emerald-50) 0%, var(--color-bg) 100%);
+}
+
+.impact-hero .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 6px 16px;
+  background: white;
+  border: 1px solid var(--emerald-100);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--emerald-700);
+  margin-bottom: var(--space-xl);
+}
+
+.impact-hero h1 {
+  max-width: 640px;
+  margin: 0 auto var(--space-lg);
+}
+
+.impact-hero p {
+  font-size: var(--font-size-lg);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ---------- Big Counters ---------- */
+.impact-counters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+  margin-top: var(--space-3xl);
+}
+
+.counter-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  text-align: center;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.counter-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--emerald-400), var(--emerald-600));
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.counter-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.counter-card:hover::before {
+  opacity: 1;
+}
+
+.counter-icon {
+  font-size: 40px;
+  margin-bottom: var(--space-md);
+}
+
+.counter-value {
+  font-size: var(--font-size-5xl);
+  font-weight: 900;
+  color: var(--emerald-600);
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+  letter-spacing: -0.02em;
+}
+
+.counter-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.counter-detail {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--space-sm);
+}
+
+/* ---------- Impact By Region ---------- */
+.region-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.region-chart {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+}
+
+.region-chart h3 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.bar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.bar-label {
+  width: 100px;
+  min-width: 100px;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  text-align: right;
+}
+
+.bar-track {
+  flex: 1;
+  height: 24px;
+  background: var(--slate-100);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--emerald-400), var(--emerald-600));
+  border-radius: var(--radius-full);
+  transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  width: 0;
+}
+
+.bar-fill.animated {
+  /* width is set inline */
+}
+
+.bar-value {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--slate-600);
+  min-width: 50px;
+}
+
+/* ---------- Impact Timeline / Milestones ---------- */
+.milestones {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.milestone-card {
+  display: flex;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.milestone-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.milestone-date {
+  min-width: 80px;
+  text-align: center;
+  padding: var(--space-sm);
+  background: var(--emerald-50);
+  border-radius: var(--radius-md);
+  align-self: flex-start;
+}
+
+.milestone-date .month {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--emerald-700);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.milestone-date .year {
+  font-size: var(--font-size-xs);
+  color: var(--emerald-600);
+}
+
+.milestone-info h4 {
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-xs);
+}
+
+.milestone-info p {
+  font-size: var(--font-size-sm);
+}
+
+/* ---------- Leaderboard ---------- */
+.leaderboard {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.leaderboard-header {
+  padding: var(--space-lg) var(--space-xl);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.leaderboard-header h3 {
+  font-size: var(--font-size-lg);
+}
+
+.leaderboard-body {
+  padding: var(--space-md) var(--space-xl);
+}
+
+.leaderboard-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.leaderboard-item:last-child {
+  border-bottom: none;
+}
+
+.leaderboard-rank {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: var(--font-size-sm);
+  background: var(--slate-100);
+  color: var(--slate-600);
+}
+
+.leaderboard-rank.gold { background: #fef3c7; color: #92400e; }
+.leaderboard-rank.silver { background: var(--slate-200); color: var(--slate-700); }
+.leaderboard-rank.bronze { background: #fed7aa; color: #9a3412; }
+
+.leaderboard-user {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.leaderboard-user .avatar {
+  width: 36px;
+  height: 36px;
+  font-size: var(--font-size-xs);
+}
+
+.leaderboard-user .name {
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.leaderboard-user .contribution {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.leaderboard-score {
+  font-weight: 800;
+  font-size: var(--font-size-base);
+  color: var(--emerald-600);
+}
+
+/* ---------- Impact Categories ---------- */
+.impact-categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.impact-cat-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  text-align: center;
+  transition: all var(--transition-base);
+}
+
+.impact-cat-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.impact-cat-icon {
+  font-size: 48px;
+  margin-bottom: var(--space-md);
+}
+
+.impact-cat-card h3 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.impact-cat-card p {
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.impact-cat-value {
+  font-size: var(--font-size-3xl);
+  font-weight: 900;
+  color: var(--emerald-600);
+}
+
+.impact-cat-unit {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .impact-counters {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .impact-counters {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .region-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-categories {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .bar-label {
+    width: 72px;
+    min-width: 72px;
+  }
+}

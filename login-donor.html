@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your Donor account on FoodConnect.">
+  <title>Donor Login — FoodConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="page-loader cinematic-loader" id="pageLoader">
+    <div class="loader-scene story-scene">
+      <div class="scene-divider"></div>
+      <div class="scene-left">
+        <div class="person">🧑‍🌾<span class="box-icon">🍎</span></div>
+        <div class="person">👩‍🍳<span class="box-icon">🥖</span></div>
+      </div>
+      <div class="scene-center-logo">🍃</div>
+      <div class="light-trail"></div>
+      <div class="scene-right">
+        <div class="person">🧍‍♂️
+          <div class="story-plate">🍽️</div>
+          <div class="story-heart">❤️</div>
+        </div>
+      </div>
+      <div class="flying-food fly-1">🍎</div>
+      <div class="flying-food fly-2">🥖</div>
+    </div>
+    <div class="loader-text">Nourishing Communities...</div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo-icon">🍃</div>
+        FoodConnect
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="impact.html">Impact Stats</a>
+      </div>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="login.html" class="btn btn-primary btn-spring ripple-effect">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <section class="auth-page">
+      <div class="auth-container">
+        <div class="auth-card" data-animate="zoom-in">
+          <div class="auth-header">
+            <div class="auth-logo pulse-glow" style="background: var(--emerald-500)">🏪</div>
+            <h1>Donor Portal</h1>
+            <p>Welcome back! Sign in to list surplus food.</p>
+          </div>
+
+          <div class="auth-tabs">
+            <div class="auth-tab active" id="loginTab">Log In</div>
+            <div class="auth-tab" id="signupTab">Sign Up</div>
+          </div>
+
+          <form class="auth-form" id="loginForm" data-user-type="donor">
+            <div class="form-group" id="nameGroup" style="display:none;">
+              <label class="form-label" for="fullName">Full Name</label>
+              <input type="text" class="form-input" id="name" placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input type="email" class="form-input" id="email" placeholder="donor@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="password">Password</label>
+              <input type="password" class="form-input" id="password" placeholder="••••••••" required>
+              <div class="password-strength" id="passwordStrength" style="display:none;">
+                <div class="strength-bar"></div>
+                <div class="strength-bar"></div>
+                <div class="strength-bar"></div>
+                <div class="strength-bar"></div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary auth-submit btn-spring ripple-effect" id="authSubmitBtn">
+              Sign In to Donor Portal
+            </button>
+          </form>
+
+          <footer class="auth-footer" id="authFooter">
+            <div id="authSwitchText">
+              <span class="login-msg">Don't have an account? <a href="#" id="switchToSignup">Create one</a></span>
+              <span class="signup-msg" style="display:none;">Already have an account? <a href="#" id="switchToLogin">Sign in</a></span>
+            </div>
+            <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--color-border); font-size: 13px;">
+              Wrong portal? <a href="login.html" class="text-gradient fw-bold">Select another role</a>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+
